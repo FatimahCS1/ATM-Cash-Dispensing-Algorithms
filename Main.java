@@ -13,7 +13,7 @@ public class Main {
 
         // We take input from the user, which is the amount.
 
-        // ================= GREEDY =================
+        //  GREEDY 
         
         long startGreedy = System.nanoTime();
          // save the current time in nanoseconds to measure speed
@@ -32,7 +32,7 @@ public class Main {
          // print the result and the time taken (end - start)
 
 
-        // ================= DP =================
+        // DP 
         
         long startDP = System.nanoTime();
         // Start the timer
@@ -54,7 +54,7 @@ public class Main {
 
         
 
-    // ================= BRUTE FORCE =================
+    // BRUTE FORCE 
         long startBF = System.nanoTime();
                // Start the timer
 
