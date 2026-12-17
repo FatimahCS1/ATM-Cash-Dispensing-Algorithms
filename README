@@ -52,8 +52,6 @@ Uses a bottom-up approach to solve the problem by breaking it into smaller subpr
 
 ## Algorithm Comparison
 
-The three algorithms are compared based on the following criteria:
-
 | Criterion | Brute Force | Greedy | Dynamic Programming |
 |---|---|---|---|
 | Optimality | Always optimal | Optimal for SAR denominations | Always optimal |
